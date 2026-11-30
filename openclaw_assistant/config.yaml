@@ -16,7 +16,7 @@ host_network: true
 # Home Assistant Ingress (UI inside the add-on page)
 ingress: true
 ingress_port: 48099
-panel_title: OpenClaw (fork)
+panel_title: OpenClaw Assistant
 panel_icon: mdi:robot
 
 # Liveness probe for the Supervisor: the ingress proxy (nginx) is the add-on's
